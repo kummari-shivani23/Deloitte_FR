@@ -1,0 +1,4 @@
+ INSERT INTO job
+ (title,company_name,location,salary)
+ VALUES
+ ({{Job_Post_Form.data.Input1}},{{Job_Post_Form.data.Input2}},{{Job_Post_Form.data.Input3}},{{Job_Post_Form.data.Input4}});

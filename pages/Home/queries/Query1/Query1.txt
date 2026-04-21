@@ -1,0 +1,40 @@
+CREATE TYPE job_type_enum AS ENUM ('Full-Time', 'Part-Time', 'Contract', 'Internship');
+
+CREATE TYPE status_enum AS ENUM ('Open', 'Closed');
+
+-- Please enter a valid table name and hit RUN
+CREATE TABLE job (
+    job_id SERIAL PRIMARY KEY,
+    title VARCHAR(150) NOT NULL,
+    company_name VARCHAR(150) NOT NULL,
+    location VARCHAR(100),
+    salary NUMERIC(10,2),
+    job_type job_type_enum DEFAULT 'Full-Time',
+    description TEXT,
+    posted_date DATE,
+    status status_enum DEFAULT 'Open',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+INSERT INTO job (title, company_name, location, salary, job_type, description, posted_date, status)
+VALUES
+('Software Engineer', 'Tech Solutions', 'Hyderabad', 600000, 'Full-Time', 'Develop web apps', '2026-04-01', 'Open'),
+
+('Data Analyst', 'DataCorp', 'Bangalore', 500000, 'Full-Time', 'Analyze data', '2026-04-02', 'Open'),
+
+('Web Developer', 'WebWorks', 'Chennai', 450000, 'Contract', 'Build websites', '2026-04-03', 'Open'),
+
+('HR Manager', 'PeopleFirst', 'Mumbai', 700000, 'Full-Time', 'Manage HR tasks', '2026-04-04', 'Closed'),
+
+('Graphic Designer', 'Creative Studio', 'Delhi', 400000, 'Part-Time', 'Design graphics', '2026-04-05', 'Open'),
+
+('Marketing Executive', 'MarketPro', 'Pune', 420000, 'Full-Time', 'Digital marketing', '2026-04-06', 'Open'),
+
+('System Administrator', 'NetSecure', 'Hyderabad', 550000, 'Full-Time', 'Maintain systems', '2026-04-07', 'Open'),
+
+('Mobile App Developer', 'AppTech', 'Bangalore', 650000, 'Full-Time', 'Build mobile apps', '2026-04-08', 'Open'),
+
+('Intern - Software', 'Startup Hub', 'Remote', 150000, 'Internship', 'Assist dev work', '2026-04-09', 'Open'),
+
+('Project Manager', 'BuildRight', 'Noida', 800000, 'Full-Time', 'Manage projects', '2026-04-10', 'Closed');

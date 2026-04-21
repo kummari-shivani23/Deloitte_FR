@@ -1,0 +1,94 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 33,
+  "boxShadow": "none",
+  "configureMenuItems": {
+    "config": {
+      "id": "config",
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "Menu Item"
+    },
+    "id": "config",
+    "label": "Configure menu items"
+  },
+  "dynamicBindingPathList": [
+    {
+      "key": "menuColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isCompact": false,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "yyvjkdbtml",
+  "label": "Open Menu",
+  "leftColumn": 62,
+  "menuColor": "{{appsmith.theme.colors.primaryColor}}",
+  "menuItems": {
+    "menuItem1": {
+      "id": "menuItem1",
+      "index": 0,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "First Menu Item",
+      "widgetId": ""
+    },
+    "menuItem2": {
+      "id": "menuItem2",
+      "index": 1,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "Second Menu Item",
+      "widgetId": ""
+    },
+    "menuItem3": {
+      "id": "menuItem3",
+      "index": 2,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "Third Menu Item",
+      "widgetId": ""
+    },
+    "menuItem4hdw15t1o7": {
+      "id": "menuItem4hdw15t1o7",
+      "index": 4,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "Menu Item",
+      "widgetId": "02km1r4hy6"
+    },
+    "menuItemdr0fhl8vty": {
+      "id": "menuItemdr0fhl8vty",
+      "index": 3,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "Menu Item",
+      "widgetId": "ljbhh19k4c"
+    }
+  },
+  "menuItemsSource": "DYNAMIC",
+  "menuVariant": "PRIMARY",
+  "mobileBottomRow": 33,
+  "mobileLeftColumn": 44,
+  "mobileRightColumn": 52,
+  "mobileTopRow": 29,
+  "needsErrorInfo": false,
+  "parentColumnSpace": 6.53125,
+  "parentId": "p6imnxl734",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "renderMode": "CANVAS",
+  "rightColumn": 64,
+  "sourceData": "[]",
+  "topRow": 29,
+  "type": "MENU_BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "tssbgsjh8z",
+  "widgetName": "MenuButton1"
+}
