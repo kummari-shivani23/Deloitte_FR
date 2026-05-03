@@ -26,6 +26,9 @@
   "dynamicTriggerPathList": [
     {
       "key": "groupButtons.groupButton1.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton2.onClick"
     }
   ],
   "groupButtons": {
@@ -53,6 +56,7 @@
       "isVisible": true,
       "label": "Add",
       "menuItems": {},
+      "onClick": "{{navigateTo('JOB', {}, 'SAME_WINDOW');}}",
       "placement": "CENTER",
       "widgetId": ""
     },
